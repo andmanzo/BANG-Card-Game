@@ -1,0 +1,73 @@
+Turno 1: Tocca a Armando!
+Armando ha giocato Prigione.
+Armando ha messo in Prigione Carlo!
+
+Armando ha giocato Bang!.
+Armando ha scelto come bersaglio Ernesto!
+Armando ha sparato Ernesto!
+
+Armando ha giocato Winchester.
+Armando ha equipaggiato Winchester.
+
+Armando ha giocato Duello.
+Armando ha scelto come bersaglio Ernesto!
+Ernesto scarta un Bang!
+Armando non ha un Bang! da scartare: ha perso il duello!
+
+Armando ha giocato Panico!.
+Armando ha scelto come bersaglio Ernesto!
+Armando ha rubato una carta dalla mano di Ernesto!
+
+
+Armando ha giocato Dinamite.
+
+Armando ha passato il turno.
+
+Turno 2: Tocca a Basilio!
+Basilio ha giocato WellsFargo.
+Basilio pesca tre carte.
+
+Basilio ha giocato Prigione.
+Basilio non può giocare la prigione contro un giocatore arrestato.
+
+Basilio ha giocato Prigione.
+Basilio ha messo in Prigione Delogu!
+
+Basilio ha giocato Duello.
+Basilio ha scelto come bersaglio Ernesto!
+Ernesto scarta un Bang!
+Basilio scarta un Bang!
+Ernesto non ha un Bang! da scartare: ha perso il duello!
+
+Basilio ha passato il turno.
+
+Turno 3: Tocca a Carlo!
+Si applica l'effetto di Prigione!
+Carta estratta per l'effetto di Prigione: CatBalou, K di Cuori.
+Carlo ha evaso la Prigione!
+
+Carlo ha giocato Gatling.
+Armando ha giocato Mancato: non subisce danno!
+Basilio ha giocato Mancato: non subisce danno!
+Delogu ha giocato Mancato: non subisce danno!
+Carlo ha sparato Ernesto!
+
+Carlo ha giocato Duello.
+Carlo ha scelto come bersaglio Ernesto!
+Ernesto non ha un Bang! da scartare: ha perso il duello!
+Carlo ha ucciso Ernesto, Fuorilegge: incassa la taglia sulla sua testa!
+Carlo pesca 3 carte.
+
+Carlo ha passato il turno.
+
+Turno 4: Tocca a Delogu!
+Si applica l'effetto di Prigione!
+Carta estratta per l'effetto di Prigione: Bang!, 8 di Fiori.
+Delogu passa il turno in gatta buia!
+
+Turno 5: Tocca a Armando!
+
+Si applica l'effetto di Dinamite!
+Carta estratta per l'effetto di Dinamite: Schofield, K di Picche.
+La dinamite non esplode. Passa a Basilio!
+

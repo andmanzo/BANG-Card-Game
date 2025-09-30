@@ -1,0 +1,3 @@
+/Users/macaboro/CLionProjects/Manzo Andrea (60:61:66310) - Progetto Finale PR1 /cmake-build-debug/CMakeFiles/BANG.dir
+/Users/macaboro/CLionProjects/Manzo Andrea (60:61:66310) - Progetto Finale PR1 /cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/macaboro/CLionProjects/Manzo Andrea (60:61:66310) - Progetto Finale PR1 /cmake-build-debug/CMakeFiles/rebuild_cache.dir

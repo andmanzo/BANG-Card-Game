@@ -1,0 +1,24 @@
+# ninja log v5
+1	1487	1677235126857844689	CMakeFiles/BANG.dir/Librerie/Funzioni_AI.c.o	f6e2dae1732f968c
+0	47	1677235312270842590	build.ninja	53972c0fae7491f6
+1	1467	1677235126836544363	CMakeFiles/BANG.dir/Librerie/Automatica.c.o	1170cfe2800056e6
+1472	1500	1677235126871203943	CMakeFiles/BANG.dir/main.c.o	766fe54dd40aae4e
+1	1468	1677235126837023718	CMakeFiles/BANG.dir/Librerie/Input_e_Interazione.c.o	416873bad47b93df
+1468	1502	1677235126873293019	CMakeFiles/BANG.dir/Librerie/Utility_Stampa.c.o	3d137c77ba1e9cb9
+1	1476	1677235126846152280	CMakeFiles/BANG.dir/Librerie/Carte.c.o	fe6754c20674e7d8
+1505	1718	1677235127089583513	BANG	d932822471912576
+1	1472	1677235126842851465	CMakeFiles/BANG.dir/Librerie/Funzioni_Primarie.c.o	71bc2578f67a19bc
+0	1468	1677235126836545447	CMakeFiles/BANG.dir/Librerie/Manuale.c.o	4bdfc9f7fca04b49
+1467	1497	1677235126868006124	CMakeFiles/BANG.dir/Librerie/Allocazioni_e_Gestione_File.c.o	eddf5904dbf0d15e
+1468	1505	1677235126876525171	CMakeFiles/BANG.dir/Librerie/Libreria_Bang.c.o	2e416957fbfe5c5e
+1	246	1677850272889070442	CMakeFiles/BANG.dir/main.c.o	766fe54dd40aae4e
+2	247	1677850272890565532	CMakeFiles/BANG.dir/Librerie/Utility_Stampa.c.o	3d137c77ba1e9cb9
+2	248	1677850272889136899	CMakeFiles/BANG.dir/Librerie/Allocazioni_e_Gestione_File.c.o	eddf5904dbf0d15e
+3	249	1677850272891337723	CMakeFiles/BANG.dir/Librerie/Input_e_Interazione.c.o	416873bad47b93df
+3	250	1677850272892301784	CMakeFiles/BANG.dir/Librerie/Carte.c.o	fe6754c20674e7d8
+1	253	1677850272895463711	CMakeFiles/BANG.dir/Librerie/Libreria_Bang.c.o	2e416957fbfe5c5e
+246	280	1677850272925061567	CMakeFiles/BANG.dir/Librerie/Funzioni_Primarie.c.o	71bc2578f67a19bc
+247	280	1677850272924817322	CMakeFiles/BANG.dir/Librerie/Manuale.c.o	4bdfc9f7fca04b49
+248	285	1677850272930024660	CMakeFiles/BANG.dir/Librerie/Automatica.c.o	1170cfe2800056e6
+249	300	1677850272944731903	CMakeFiles/BANG.dir/Librerie/Funzioni_AI.c.o	f6e2dae1732f968c
+300	428	1677850273073647584	BANG	d932822471912576

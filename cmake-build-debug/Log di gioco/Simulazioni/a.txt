@@ -1,0 +1,59 @@
+
+Turno 1: Tocca a Saul!
+
+Saul ha equipaggiato Volcanic.
+Saul ha giocato CatBalou su Lalo!, che sceglie di scartare una carta dalla sua mano!
+Saul ha giocato Panico! su Kim: ha rubato CatBalou dalla sua mano!
+Saul ha scelto come bersaglio del suo Bang Kim!
+Saul ha sparato Kim!
+Saul ha messo in Prigione Lalo!
+Saul ha scelto come bersaglio del suo Bang Kim!
+Saul ha sparato Kim!
+Saul ha scelto come bersaglio del suo Bang Kim!
+Saul ha sparato Kim!
+Saul ha giocato CatBalou su Lalo!, che sceglie di scartare una carta dalla sua mano!
+Saul ha passato il turno.
+
+Turno 2: Tocca a Howard!
+
+Howard ha scelto come bersaglio del suo Bang Saul!
+Howard ha sparato Saul!
+Howard ha equipaggiato Volcanic.
+Howard ha giocato Duello scegliendo come bersaglio Saul!
+Saul non ha un Bang! da scartare: ha perso il duello!
+Howard ha messo in gioco Barile.
+Howard ha scelto come bersaglio del suo Bang Saul!
+Howard ha sparato Saul!
+Howard ha passato il turno.
+
+Turno 3: Tocca a Gus!
+
+Gus ha giocato Duello scegliendo come bersaglio Saul!
+Saul non ha un Bang! da scartare: ha perso il duello!
+Gus ha scelto come bersaglio del suo Bang Lalo!
+Gus ha sparato Lalo!
+Gus ha equipaggiato Schofield.
+Gus ha messo in gioco Mirino.
+Gus ha passato il turno.
+
+Turno 4: Tocca a Lalo!
+
+Si applica l'effetto di Prigione!
+Carta estratta per l'effetto di Prigione: Emporio, Q di Picche.
+Lalo passa il turno in gatta buia!
+
+
+Turno 5: Tocca a Kim!
+
+Kim ha scelto come bersaglio del suo Bang Lalo!
+Kim ha sparato Lalo!
+Kim ha giocato Gatling!
+Kim ha sparato Lalo!
+Kim ha sparato Saul, il proiettile lo ha ucciso!
+Carta estratta per l'effetto di Barile: Panico!, J di Cuori.
+Howard ha trovato riparo dietro al Barile!
+Gus ha giocato Mancato: non subisce danno!
+Kim ha ucciso Saul!
+
+
+Fine partita: Vincono i Fuorilegge!

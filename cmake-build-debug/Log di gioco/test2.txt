@@ -1,0 +1,57 @@
+Turno 1: Tocca a Beatrice!
+Beatrice ha giocato Schofield.
+Beatrice ha equipaggiato Schofield.
+
+Beatrice ha giocato Prigione.
+Beatrice ha messo in Prigione Antonio!
+
+Beatrice ha passato il turno.
+
+Turno 2: Tocca a Carlotta!
+Carlotta ha giocato Indiani.
+Danilo non ha un Bang! per difendersi dagli Indiani. Perde una Pallottola!
+Eladio ha usato un Bang! per difendersi dagli Indiani!
+Federico ha usato un Bang! per difendersi dagli Indiani!
+Gabriele ha usato un Bang! per difendersi dagli Indiani!
+Antonio ha usato un Bang! per difendersi dagli Indiani!
+Beatrice ha usato un Bang! per difendersi dagli Indiani!
+
+Carlotta ha giocato Bang!.
+Carlotta ha scelto come bersaglio Danilo!
+Danilo ha giocato Mancato: non subisce danno!
+
+Carlotta ha passato il turno.
+
+Turno 3: Tocca a Danilo!
+Danilo ha giocato WellsFargo.
+Danilo pesca tre carte.
+
+Danilo ha giocato Volcanic.
+Danilo ha equipaggiato Volcanic.
+
+Danilo ha giocato Bang!.
+Danilo ha scelto come bersaglio Eladio!
+Danilo ha sparato Eladio!
+
+Danilo ha giocato Bang!.
+Danilo ha scelto come bersaglio Eladio!
+Danilo ha sparato Eladio!
+
+Danilo ha giocato Duello.
+Danilo ha scelto come bersaglio Eladio!
+Eladio non ha un Bang! da scartare: ha perso il duello!
+
+Danilo ha passato il turno.
+
+Turno 4: Tocca a Eladio!
+Eladio ha passato il turno.
+
+Turno 5: Tocca a Federico!
+Federico ha giocato Bang!.
+Federico ha scelto come bersaglio Eladio!
+Federico ha sparato Eladio, il proiettile lo ha ucciso!
+Federico ha ucciso Eladio!
+
+Federico ha passato il turno.
+
+Turno 6: Tocca a Gabriele!
